@@ -12,7 +12,7 @@ const Header = () => {
 					<Link to={"/login"}>Sign In</Link>
 				</button>
 				<button className="bg-green-500 text-white border border-green-500 px-3 py-1 rounded-xl">
-					<Link to={"/register"}>Sign In</Link>
+					<Link to={"/register"}>Register</Link>
 				</button>
 			</div>
 		</header>
