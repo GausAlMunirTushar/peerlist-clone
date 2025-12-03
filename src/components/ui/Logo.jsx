@@ -1,8 +1,10 @@
+import { Link } from "react-router";
+
 const Logo = () => {
 	return (
-		<div>
+		<Link to="/">
 			<img src="./images/peerlist.svg" alt="Logo" className="h-8 w-38" />
-		</div>
+		</Link>
 	);
 };
 
