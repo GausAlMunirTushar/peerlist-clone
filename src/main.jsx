@@ -7,6 +7,7 @@ import Login from "./pages/Login.jsx";
 import Register from "./pages/Register.jsx";
 import About from "./pages/About.jsx";
 import ScrollPage from "./pages/Scroll.jsx";
+import JobsPage from "./pages/Jobs.jsx";
 
 createRoot(document.getElementById("root")).render(
 	<StrictMode>
@@ -17,6 +18,7 @@ createRoot(document.getElementById("root")).render(
 				<Route path="/register" element={<Register />} />
 				<Route path="/about" element={<About />} />
 				<Route path="/scroll" element={<ScrollPage />} />
+				<Route path="/jobs" element={<JobsPage />} />
 				<Route path="*" element={<div>Not Found</div>} />
 			</Routes>
 		</BrowserRouter>

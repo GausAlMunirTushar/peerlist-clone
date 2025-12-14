@@ -7,7 +7,7 @@ const Menu = () => {
 				<Link to={"/scroll"}>Scroll</Link>
 			</li>
 			<li>
-				<Link to={"/"}>Jobs</Link>
+				<Link to={"/jobs"}>Jobs</Link>
 			</li>
 			<li>
 				<Link to={"/"}>Lunchpad</Link>
