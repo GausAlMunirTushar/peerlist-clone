@@ -1,11 +1,17 @@
-import React from "react";
+import { Link } from "react-router";
 
 const Menu = () => {
 	return (
 		<ul className="flex gap-4">
-			<li>Scroll</li>
-			<li>Jobs</li>
-			<li>Lunchpad</li>
+			<li>
+				<Link to={"/scroll"}>Scroll</Link>
+			</li>
+			<li>
+				<Link to={"/"}>Jobs</Link>
+			</li>
+			<li>
+				<Link to={"/"}>Lunchpad</Link>
+			</li>
 		</ul>
 	);
 };
